@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-spiritforged-booster-box-english",
       "price": {
-        "amount": 215,
+        "amount": 214,
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-11-29T16:59:44.879Z"
+      "lastSeenAt": "2026-11-30T11:53:47.944Z"
     },
     {
       "source": "cardcosmos",
@@ -44,7 +44,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-11-29T07:43:03.632Z"
+      "lastSeenAt": "2026-11-30T11:53:47.944Z"
     },
     {
       "source": "face-to-face",
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-11-30T00:28:48.084Z"
+  "updatedAt": "2026-11-30T11:53:47.944Z"
 }
