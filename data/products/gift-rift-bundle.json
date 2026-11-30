@@ -30,7 +30,7 @@
         "currency": "EUR"
       },
       "availability": "preorder",
-      "lastSeenAt": "2026-11-28T23:47:05.316Z"
+      "lastSeenAt": "2026-11-30T00:28:48.084Z"
     },
     {
       "source": "stomping-grounds",
@@ -40,7 +40,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-11-28T23:47:05.316Z"
+      "lastSeenAt": "2026-11-30T00:28:48.084Z"
     }
   ],
   "claims": [
@@ -187,5 +187,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-11-28T23:47:05.316Z"
+  "updatedAt": "2026-11-30T00:28:48.084Z"
 }
