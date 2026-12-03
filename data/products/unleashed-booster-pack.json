@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-unleashed-booster-pack",
       "price": {
-        "amount": 7,
+        "amount": 8,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-03T21:37:15.829Z"
     },
     {
       "source": "face-to-face",
@@ -130,5 +130,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-02T21:44:28.735Z"
+  "updatedAt": "2026-12-03T21:37:15.829Z"
 }

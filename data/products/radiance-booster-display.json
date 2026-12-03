@@ -49,11 +49,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-tcg-radiance-booster-display-24-boosters-en",
       "price": {
-        "amount": 160,
+        "amount": 186,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-03T21:37:15.829Z"
     },
     {
       "source": "cardcosmos",
@@ -79,11 +79,11 @@
       "source": "face-to-face",
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-radiance-booster-box",
       "price": {
-        "amount": 129.99,
+        "amount": 149.99,
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-03T21:37:15.829Z"
     }
   ],
   "claims": [
@@ -501,5 +501,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-02T21:44:28.735Z"
+  "updatedAt": "2026-12-03T21:37:15.829Z"
 }

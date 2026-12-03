@@ -23,11 +23,11 @@
       "source": "face-to-face",
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-radiance-pre-rift-kit",
       "price": {
-        "amount": 26.99,
+        "amount": 49.99,
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-03T21:37:15.829Z"
     }
   ],
   "claims": [
@@ -144,5 +144,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-02T21:44:28.735Z"
+  "updatedAt": "2026-12-03T21:37:15.829Z"
 }
