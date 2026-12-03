@@ -20908,5 +20908,185 @@
     "languageTag": "ZH",
     "dateAdded": "2026-11-25 13:05:23",
     "firstSeenAt": "2026-11-27T03:39:55.600Z"
+  },
+  "927122": {
+    "id": 927122,
+    "name": "Legacy Pre-Rift Kit: Noxus",
+    "kind": "sealed",
+    "category": "Riftbound Riftbound Box Sets",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:35:06",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927123": {
+    "id": 927123,
+    "name": "Legacy Pre-Rift Kit: Ionia",
+    "kind": "sealed",
+    "category": "Riftbound Riftbound Box Sets",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:35:42",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927124": {
+    "id": 927124,
+    "name": "Legacy Pre-Rift Kit: Freljord",
+    "kind": "sealed",
+    "category": "Riftbound Riftbound Box Sets",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:37:22",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927125": {
+    "id": 927125,
+    "name": "Legacy Pre-Rift Kit: Bilgewater",
+    "kind": "sealed",
+    "category": "Riftbound Riftbound Box Sets",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:38:01",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927126": {
+    "id": 927126,
+    "name": "Legacy Pre-Rift Kit: Piltover & Zaun",
+    "kind": "sealed",
+    "category": "Riftbound Riftbound Box Sets",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:38:38",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927127": {
+    "id": 927127,
+    "name": "Legacy Pre-Rift Kit: Demacia",
+    "kind": "sealed",
+    "category": "Riftbound Riftbound Box Sets",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:39:14",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927128": {
+    "id": 927128,
+    "name": "Garen Champion Deck",
+    "kind": "sealed",
+    "category": "Riftbound Champion Decks",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:45:21",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927129": {
+    "id": 927129,
+    "name": "Lux Champion Deck",
+    "kind": "sealed",
+    "category": "Riftbound Champion Decks",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:46:01",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927130": {
+    "id": 927130,
+    "name": "Ashe Champion Deck",
+    "kind": "sealed",
+    "category": "Riftbound Champion Decks",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:46:38",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927131": {
+    "id": 927131,
+    "name": "Tryndamere Champion Deck",
+    "kind": "sealed",
+    "category": "Riftbound Champion Decks",
+    "expansionId": 6924,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:47:16",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927140": {
+    "id": 927140,
+    "name": "Proving Grounds 2nd Edition",
+    "kind": "sealed",
+    "category": "Riftbound Riftbound Box Sets",
+    "expansionId": 6993,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 13:55:07",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927147": {
+    "id": 927147,
+    "name": "Minion",
+    "kind": "single",
+    "category": "Riftbound Single",
+    "expansionId": 6995,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 14:03:40",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927148": {
+    "id": 927148,
+    "name": "The Reckoning Booster Box",
+    "kind": "sealed",
+    "category": "Riftbound Display",
+    "expansionId": 6994,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 14:10:31",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927150": {
+    "id": 927150,
+    "name": "The Reckoning Booster",
+    "kind": "sealed",
+    "category": "Riftbound Booster",
+    "expansionId": 6994,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 14:11:35",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927151": {
+    "id": 927151,
+    "name": "The Reckoning Vault",
+    "kind": "sealed",
+    "category": "Riftbound Riftbound Box Sets",
+    "expansionId": 6994,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 14:12:49",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927153": {
+    "id": 927153,
+    "name": "The Reckoning Case (6x Booster Box)",
+    "kind": "sealed",
+    "category": "Riftbound Display",
+    "expansionId": 6994,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 14:16:39",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927158": {
+    "id": 927158,
+    "name": "Vayne Champion Deck",
+    "kind": "sealed",
+    "category": "Riftbound Champion Decks",
+    "expansionId": 6994,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 14:18:35",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927160": {
+    "id": 927160,
+    "name": "Shyvana Champion Deck",
+    "kind": "sealed",
+    "category": "Riftbound Champion Decks",
+    "expansionId": 6994,
+    "languageTag": "",
+    "dateAdded": "2026-12-01 14:19:28",
+    "firstSeenAt": "2026-12-03T15:54:36.079Z"
   }
 }
