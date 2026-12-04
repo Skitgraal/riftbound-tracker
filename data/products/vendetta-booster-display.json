@@ -37,7 +37,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-04T11:06:50.266Z"
     },
     {
       "source": "universe-tcg",
@@ -57,7 +57,7 @@
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-04T11:06:50.266Z"
     },
     {
       "source": "stomping-grounds",
@@ -73,11 +73,11 @@
       "source": "face-to-face",
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-vendetta-booster-box",
       "price": {
-        "amount": 144.99,
+        "amount": 179.99,
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-04T11:06:50.266Z"
     }
   ],
   "claims": [
@@ -463,5 +463,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-03T21:37:15.829Z"
+  "updatedAt": "2026-12-04T11:06:50.266Z"
 }

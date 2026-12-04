@@ -13,7 +13,7 @@
     "value": "2026-12-04",
     "precision": "day"
   },
-  "status": "announced",
+  "status": "released",
   "reliability": "confirmed",
   "image": "media/gift-rift-bundle-c572b1da.jpg",
   "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/LOLRiftboundGiftofRiftBundleEN.webp?v=1796303972&width=1200",
@@ -40,7 +40,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-04T11:06:50.266Z"
     },
     {
       "source": "cardcosmos",
@@ -233,5 +233,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-03T21:37:15.829Z"
+  "updatedAt": "2026-12-04T11:06:50.266Z"
 }

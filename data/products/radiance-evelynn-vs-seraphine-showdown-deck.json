@@ -27,7 +27,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-04T11:06:50.266Z"
     },
     {
       "source": "cardcosmos",
@@ -37,7 +37,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-04T11:06:50.266Z"
     },
     {
       "source": "stomping-grounds",
@@ -53,11 +53,11 @@
       "source": "face-to-face",
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-radiance-showdown-deck-evelynn-vs-seraphine",
       "price": {
-        "amount": 24.99,
+        "amount": 29.99,
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-02T21:44:28.735Z"
+      "lastSeenAt": "2026-12-04T11:06:50.266Z"
     }
   ],
   "claims": [
@@ -255,5 +255,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-03T21:37:15.829Z"
+  "updatedAt": "2026-12-04T11:06:50.266Z"
 }
