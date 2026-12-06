@@ -44,7 +44,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-05T21:56:53.480Z"
+      "lastSeenAt": "2026-12-06T21:57:36.827Z"
     },
     {
       "source": "face-to-face",
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-06T13:43:14.459Z"
+  "updatedAt": "2026-12-06T21:57:36.827Z"
 }
