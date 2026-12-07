@@ -24,7 +24,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-06T13:43:14.459Z"
+      "lastSeenAt": "2026-12-07T15:44:19.859Z"
     },
     {
       "source": "face-to-face",
@@ -34,7 +34,7 @@
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-06T13:43:14.459Z"
+      "lastSeenAt": "2026-12-07T15:44:19.859Z"
     }
   ],
   "claims": [
@@ -175,5 +175,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-06T13:43:14.459Z"
+  "updatedAt": "2026-12-07T15:44:19.859Z"
 }
