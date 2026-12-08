@@ -30,11 +30,11 @@
       "source": "face-to-face",
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-radiance-booster-pack",
       "price": {
-        "amount": 6.99,
+        "amount": 5.99,
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-07T15:44:19.859Z"
+      "lastSeenAt": "2026-12-08T05:11:48.557Z"
     }
   ],
   "claims": [
@@ -184,5 +184,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-07T15:44:19.859Z"
+  "updatedAt": "2026-12-08T05:11:48.557Z"
 }
