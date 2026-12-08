@@ -27,7 +27,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-07T15:44:19.859Z"
+      "lastSeenAt": "2026-12-08T18:48:23.093Z"
     },
     {
       "source": "cardcosmos",
@@ -37,7 +37,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-07T15:44:19.859Z"
+      "lastSeenAt": "2026-12-08T18:48:23.093Z"
     },
     {
       "source": "stomping-grounds",
@@ -47,7 +47,7 @@
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-07T15:44:19.859Z"
+      "lastSeenAt": "2026-12-08T18:48:23.093Z"
     },
     {
       "source": "face-to-face",
@@ -336,5 +336,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-08T05:11:48.557Z"
+  "updatedAt": "2026-12-08T18:48:23.093Z"
 }
