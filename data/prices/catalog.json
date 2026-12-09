@@ -21088,5 +21088,65 @@
     "languageTag": "",
     "dateAdded": "2026-12-01 14:19:28",
     "firstSeenAt": "2026-12-03T15:54:36.079Z"
+  },
+  "927455": {
+    "id": 927455,
+    "name": "Fury Rune",
+    "kind": "single",
+    "category": "Riftbound Single",
+    "expansionId": 6921,
+    "languageTag": "",
+    "dateAdded": "2026-12-08 12:58:38",
+    "firstSeenAt": "2026-12-09T00:08:21.322Z"
+  },
+  "927468": {
+    "id": 927468,
+    "name": "Calm Rune",
+    "kind": "single",
+    "category": "Riftbound Single",
+    "expansionId": 6921,
+    "languageTag": "",
+    "dateAdded": "2026-12-08 13:01:11",
+    "firstSeenAt": "2026-12-09T00:08:21.322Z"
+  },
+  "927471": {
+    "id": 927471,
+    "name": "Mind Rune",
+    "kind": "single",
+    "category": "Riftbound Single",
+    "expansionId": 6921,
+    "languageTag": "",
+    "dateAdded": "2026-12-08 13:02:30",
+    "firstSeenAt": "2026-12-09T00:08:21.322Z"
+  },
+  "927474": {
+    "id": 927474,
+    "name": "Body Rune",
+    "kind": "single",
+    "category": "Riftbound Single",
+    "expansionId": 6921,
+    "languageTag": "",
+    "dateAdded": "2026-12-08 13:03:30",
+    "firstSeenAt": "2026-12-09T00:08:21.322Z"
+  },
+  "927476": {
+    "id": 927476,
+    "name": "Chaos Rune",
+    "kind": "single",
+    "category": "Riftbound Single",
+    "expansionId": 6921,
+    "languageTag": "",
+    "dateAdded": "2026-12-08 13:05:25",
+    "firstSeenAt": "2026-12-09T00:08:21.322Z"
+  },
+  "927479": {
+    "id": 927479,
+    "name": "Order Rune",
+    "kind": "single",
+    "category": "Riftbound Single",
+    "expansionId": 6921,
+    "languageTag": "",
+    "dateAdded": "2026-12-08 13:06:24",
+    "firstSeenAt": "2026-12-09T00:08:21.322Z"
   }
 }
