@@ -26,11 +26,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-gift-of-the-rift-bundle-english",
       "price": {
-        "amount": 267,
+        "amount": 133,
         "currency": "EUR"
       },
-      "availability": "preorder",
-      "lastSeenAt": "2026-12-08T18:48:23.093Z"
+      "availability": "out_of_stock",
+      "lastSeenAt": "2026-12-09T04:53:25.866Z"
     },
     {
       "source": "stomping-grounds",
@@ -230,8 +230,17 @@
       "url": "https://cardcosmos.de/products/riftbound-league-of-legends-gift-of-the-rift-bundle-englisch",
       "evidence": "Riftbound: League of Legends - Gift of the Rift Bundle - EN · 139.9 EUR · disponible",
       "observedAt": "2026-12-03T21:37:15.829Z"
+    },
+    {
+      "field": "status",
+      "value": "released",
+      "source": "universe-tcg",
+      "tier": "relay",
+      "url": "https://www.universetcg.com/products/riftbound-gift-of-the-rift-bundle-english",
+      "evidence": "Riftbound: League of Legends TCG - Gift of the Rift Bundle · 133 EUR · indisponible",
+      "observedAt": "2026-12-09T04:53:25.866Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-08T18:48:23.093Z"
+  "updatedAt": "2026-12-09T04:53:25.866Z"
 }
