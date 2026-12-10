@@ -7,7 +7,7 @@
   "msrp": null,
   "announcedAt": null,
   "releaseDate": null,
-  "status": "rumor",
+  "status": "preorder",
   "reliability": "unconfirmed",
   "image": "media/reckoning-booster-display-4e568287.jpg",
   "imageSource": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/uvsrb07bd01en.png?v=1794781777&width=1200",
@@ -23,8 +23,8 @@
         "amount": 139,
         "currency": "EUR"
       },
-      "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-09T21:23:19.916Z"
+      "availability": "preorder",
+      "lastSeenAt": "2026-12-10T10:31:24.427Z"
     }
   ],
   "claims": [
@@ -63,8 +63,17 @@
       "url": "https://www.universetcg.com/products/riftbound-tcg-the-reckoning-booster-display-en",
       "evidence": "Riftbound TCG: The Reckoning Booster Display · 140 EUR · précommande · indisponible",
       "observedAt": "2026-11-24T19:37:51.814Z"
+    },
+    {
+      "field": "status",
+      "value": "preorder",
+      "source": "universe-tcg",
+      "tier": "relay",
+      "url": "https://www.universetcg.com/products/riftbound-tcg-the-reckoning-booster-display-en",
+      "evidence": "Riftbound TCG: The Reckoning Booster Display · 139 EUR · précommande · disponible",
+      "observedAt": "2026-12-10T10:31:24.427Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-09T21:23:19.916Z"
+  "updatedAt": "2026-12-10T10:31:24.427Z"
 }
