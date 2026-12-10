@@ -1,7 +1,7 @@
 {
   "prices": {
-    "lastRunAt": "2026-12-09T19:00:22.634Z",
-    "lastSuccessAt": "2026-12-09T19:00:22.634Z",
+    "lastRunAt": "2026-12-10T09:43:29.691Z",
+    "lastSuccessAt": "2026-12-10T09:43:29.691Z",
     "consecutiveFailures": 0,
     "info": {
       "priceGuideCreatedAt": "2026-12-09T01:36:11+0100",
