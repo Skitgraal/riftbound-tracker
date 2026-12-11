@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-tcg-the-reckoning-vault-en",
       "price": {
-        "amount": 45,
+        "amount": 44,
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-09T21:23:19.916Z"
+      "lastSeenAt": "2026-12-11T05:59:30.133Z"
     }
   ],
   "claims": [
@@ -66,5 +66,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-09T21:23:19.916Z"
+  "updatedAt": "2026-12-11T05:59:30.133Z"
 }

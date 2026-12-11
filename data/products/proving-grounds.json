@@ -27,17 +27,17 @@
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-09T21:23:19.916Z"
+      "lastSeenAt": "2026-12-11T05:59:30.133Z"
     },
     {
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-league-of-legends-tcg-proving-grounds-reprint-en",
       "price": {
-        "amount": 56,
+        "amount": 55,
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-09T21:23:19.916Z"
+      "lastSeenAt": "2026-12-11T05:59:30.133Z"
     },
     {
       "source": "stomping-grounds",
@@ -47,7 +47,7 @@
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-09T21:23:19.916Z"
+      "lastSeenAt": "2026-12-11T05:59:30.133Z"
     }
   ],
   "claims": [
@@ -182,5 +182,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-09T21:23:19.916Z"
+  "updatedAt": "2026-12-11T05:59:30.133Z"
 }
