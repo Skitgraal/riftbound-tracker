@@ -21148,5 +21148,15 @@
     "languageTag": "",
     "dateAdded": "2026-12-08 13:06:24",
     "firstSeenAt": "2026-12-09T00:08:21.322Z"
+  },
+  "928430": {
+    "id": 928430,
+    "name": "Gift of the Rift Rune Pack (36 Runes)",
+    "kind": "sealed",
+    "category": "Riftbound Riftbound Box Sets",
+    "expansionId": 6921,
+    "languageTag": "",
+    "dateAdded": "2026-12-11 10:45:09",
+    "firstSeenAt": "2026-12-12T06:35:26.823Z"
   }
 }
