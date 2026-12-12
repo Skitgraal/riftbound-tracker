@@ -27,7 +27,7 @@
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-11T05:59:30.133Z"
+      "lastSeenAt": "2026-12-12T14:55:35.781Z"
     },
     {
       "source": "universe-tcg",
@@ -37,7 +37,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-11T05:59:30.133Z"
+      "lastSeenAt": "2026-12-12T14:55:35.781Z"
     },
     {
       "source": "cardcosmos",
@@ -47,17 +47,17 @@
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-11T05:59:30.133Z"
+      "lastSeenAt": "2026-12-12T14:55:35.781Z"
     },
     {
       "source": "stomping-grounds",
       "url": "https://www.stompinggroundstcg.com/products/riftbound-league-of-legends-tcg-vendetta-showdown-decks-zed-vs-shen",
       "price": {
-        "amount": 12,
+        "amount": 13,
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-11T05:59:30.133Z"
+      "lastSeenAt": "2026-12-12T14:55:35.781Z"
     },
     {
       "source": "face-to-face",
@@ -67,7 +67,7 @@
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-11T05:59:30.133Z"
+      "lastSeenAt": "2026-12-12T14:55:35.781Z"
     }
   ],
   "claims": [
@@ -319,5 +319,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-11T05:59:30.133Z"
+  "updatedAt": "2026-12-12T14:55:35.781Z"
 }

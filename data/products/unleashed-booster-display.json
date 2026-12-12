@@ -24,7 +24,7 @@
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-11T05:59:30.133Z"
+      "lastSeenAt": "2026-12-12T14:55:35.781Z"
     },
     {
       "source": "cardcosmos",
@@ -34,17 +34,17 @@
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-11T05:59:30.133Z"
+      "lastSeenAt": "2026-12-12T14:55:35.781Z"
     },
     {
       "source": "stomping-grounds",
       "url": "https://www.stompinggroundstcg.com/products/riftbound-league-of-legends-tcg-unleashed-booster-box-display",
       "price": {
-        "amount": 165,
+        "amount": 155,
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-11T05:59:30.133Z"
+      "lastSeenAt": "2026-12-12T14:55:35.781Z"
     },
     {
       "source": "face-to-face",
@@ -54,7 +54,7 @@
         "currency": "CAD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-11T05:59:30.133Z"
+      "lastSeenAt": "2026-12-12T14:55:35.781Z"
     }
   ],
   "claims": [
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-11T05:59:30.133Z"
+  "updatedAt": "2026-12-12T14:55:35.781Z"
 }
