@@ -20,11 +20,11 @@
       "source": "stomping-grounds",
       "url": "https://www.stompinggroundstcg.com/products/riftbound-league-of-legends-tcg-spiritforged-pre-rift-box",
       "price": {
-        "amount": 73,
+        "amount": 72,
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-12T14:55:35.781Z"
+      "lastSeenAt": "2026-12-13T06:30:57.358Z"
     }
   ],
   "claims": [
@@ -75,5 +75,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-12T14:55:35.781Z"
+  "updatedAt": "2026-12-13T06:30:57.358Z"
 }
