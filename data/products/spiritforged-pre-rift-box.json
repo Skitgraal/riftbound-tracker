@@ -24,7 +24,7 @@
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-13T06:30:57.358Z"
+      "lastSeenAt": "2026-12-14T14:32:40.789Z"
     }
   ],
   "claims": [
@@ -75,5 +75,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-13T06:30:57.358Z"
+  "updatedAt": "2026-12-14T14:32:40.789Z"
 }

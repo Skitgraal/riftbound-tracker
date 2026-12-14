@@ -23,11 +23,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-tcg-radiance-vault-en",
       "price": {
-        "amount": 45,
+        "amount": 44,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-13T23:54:45.414Z"
+      "lastSeenAt": "2026-12-14T14:32:40.789Z"
     },
     {
       "source": "cardcosmos",
@@ -36,8 +36,8 @@
         "amount": 29.9,
         "currency": "EUR"
       },
-      "availability": "in_stock",
-      "lastSeenAt": "2026-12-13T23:54:45.414Z"
+      "availability": "out_of_stock",
+      "lastSeenAt": "2026-12-14T14:32:40.789Z"
     },
     {
       "source": "stomping-grounds",
@@ -336,5 +336,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-13T23:54:45.414Z"
+  "updatedAt": "2026-12-14T14:32:40.789Z"
 }
