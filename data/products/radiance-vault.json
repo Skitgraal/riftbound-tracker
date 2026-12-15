@@ -47,17 +47,17 @@
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-13T23:54:45.414Z"
+      "lastSeenAt": "2026-12-15T12:49:33.360Z"
     },
     {
       "source": "face-to-face",
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-radiance-vault",
       "price": {
-        "amount": 49.99,
+        "amount": 39.99,
         "currency": "CAD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-13T23:54:45.414Z"
+      "lastSeenAt": "2026-12-15T12:49:33.360Z"
     }
   ],
   "claims": [
@@ -336,5 +336,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-14T14:32:40.789Z"
+  "updatedAt": "2026-12-15T12:49:33.360Z"
 }

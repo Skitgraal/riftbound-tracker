@@ -24,7 +24,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-13T23:54:45.414Z"
+      "lastSeenAt": "2026-12-15T12:49:33.360Z"
     },
     {
       "source": "cardcosmos",
@@ -34,17 +34,17 @@
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-13T23:54:45.414Z"
+      "lastSeenAt": "2026-12-15T12:49:33.360Z"
     },
     {
       "source": "stomping-grounds",
       "url": "https://www.stompinggroundstcg.com/products/riftbound-league-of-legends-tcg-spiritforged-champion-deck-fiora",
       "price": {
-        "amount": 35,
+        "amount": 39,
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-13T23:54:45.414Z"
+      "lastSeenAt": "2026-12-15T12:49:33.360Z"
     },
     {
       "source": "face-to-face",
@@ -53,8 +53,8 @@
         "amount": 49.99,
         "currency": "CAD"
       },
-      "availability": "in_stock",
-      "lastSeenAt": "2026-12-13T23:54:45.414Z"
+      "availability": "out_of_stock",
+      "lastSeenAt": "2026-12-15T12:49:33.360Z"
     }
   ],
   "claims": [
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-13T23:54:45.414Z"
+  "updatedAt": "2026-12-15T12:49:33.360Z"
 }
