@@ -27,7 +27,7 @@
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-15T12:49:33.360Z"
+      "lastSeenAt": "2026-12-16T18:59:53.103Z"
     },
     {
       "source": "universe-tcg",
@@ -47,7 +47,7 @@
         "currency": "USD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-15T12:49:33.360Z"
+      "lastSeenAt": "2026-12-16T18:59:53.103Z"
     }
   ],
   "claims": [
@@ -182,5 +182,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-16T07:03:07.938Z"
+  "updatedAt": "2026-12-16T18:59:53.103Z"
 }

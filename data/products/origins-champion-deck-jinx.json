@@ -24,7 +24,7 @@
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-15T12:49:33.360Z"
+      "lastSeenAt": "2026-12-16T18:59:53.103Z"
     },
     {
       "source": "stomping-grounds",
@@ -34,17 +34,17 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-15T12:49:33.360Z"
+      "lastSeenAt": "2026-12-16T18:59:53.103Z"
     },
     {
       "source": "face-to-face",
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-origins-champion-deck-jinx",
       "price": {
-        "amount": 59.99,
+        "amount": 44.99,
         "currency": "CAD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-15T12:49:33.360Z"
+      "lastSeenAt": "2026-12-16T18:59:53.103Z"
     }
   ],
   "claims": [
@@ -185,5 +185,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-15T12:49:33.360Z"
+  "updatedAt": "2026-12-16T18:59:53.103Z"
 }
