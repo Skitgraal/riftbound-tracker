@@ -2,19 +2,26 @@
   "slug": "legacy-booster-display",
   "name": "Legacy Booster Display",
   "set": "Legacy",
-  "type": "display",
+  "type": "draw_product",
   "language": "EN",
   "msrp": null,
-  "announcedAt": null,
+  "announcedAt": "2026-12-14",
   "releaseDate": null,
-  "status": "preorder",
-  "reliability": "unconfirmed",
+  "status": "announced",
+  "reliability": "confirmed",
   "image": "media/legacy-booster-display-7cc9c4f6.jpg",
   "imageSource": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/uvsrb06bd01en.png?v=1794781719&width=1200",
-  "officialUrl": null,
+  "officialUrl": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
   "cmProductId": null,
   "possibleDuplicateOf": null,
-  "draws": [],
+  "draws": [
+    {
+      "opensAt": "2027-01-06T17:00:00.000Z",
+      "closesAt": "2027-01-08T17:00:00.000Z",
+      "url": null,
+      "region": "North America and Europe"
+    }
+  ],
   "offers": [
     {
       "source": "universe-tcg",
@@ -72,8 +79,85 @@
       "url": "https://www.universetcg.com/products/riftbound-tcg-legacy-booster-display-24-boosters-en",
       "evidence": "Riftbound TCG: Legacy Booster Display (24 Boosters) · 140 EUR · précommande · disponible",
       "observedAt": "2026-11-24T19:37:51.814Z"
+    },
+    {
+      "field": "name",
+      "value": "Legacy Booster Display",
+      "source": "riot-news",
+      "tier": "official",
+      "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
+      "evidence": "Starting January 6th, 2027, players in North America and Europe can sign up to be selected to purchase one Legacy Booster Display.",
+      "observedAt": "2026-12-16T07:03:07.938Z"
+    },
+    {
+      "field": "set",
+      "value": "Legacy",
+      "source": "riot-news",
+      "tier": "official",
+      "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
+      "evidence": "Starting January 6th, 2027, players in North America and Europe can sign up to be selected to purchase one Legacy Booster Display.",
+      "observedAt": "2026-12-16T07:03:07.938Z"
+    },
+    {
+      "field": "type",
+      "value": "draw_product",
+      "source": "riot-news",
+      "tier": "official",
+      "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
+      "evidence": "Starting January 6th, 2027, players in North America and Europe can sign up to be selected to purchase one Legacy Booster Display.",
+      "observedAt": "2026-12-16T07:03:07.938Z"
+    },
+    {
+      "field": "status",
+      "value": "announced",
+      "source": "riot-news",
+      "tier": "official",
+      "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
+      "evidence": "Starting January 6th, 2027, players in North America and Europe can sign up to be selected to purchase one Legacy Booster Display.",
+      "observedAt": "2026-12-16T07:03:07.938Z"
+    },
+    {
+      "field": "imageFallback",
+      "value": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/107f6db3b6e4be9fbaeee114acaa24ad896ac416-1267x713.jpg",
+      "source": "riot-news",
+      "tier": "official",
+      "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
+      "evidence": "Starting January 6th, 2027, players in North America and Europe can sign up to be selected to purchase one Legacy Booster Display.",
+      "observedAt": "2026-12-16T07:03:07.938Z"
+    },
+    {
+      "field": "officialUrl",
+      "value": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
+      "source": "riot-news",
+      "tier": "official",
+      "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
+      "evidence": "Starting January 6th, 2027, players in North America and Europe can sign up to be selected to purchase one Legacy Booster Display.",
+      "observedAt": "2026-12-16T07:03:07.938Z"
+    },
+    {
+      "field": "announcedAt",
+      "value": "2026-12-14",
+      "source": "riot-news",
+      "tier": "official",
+      "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
+      "evidence": "Starting January 6th, 2027, players in North America and Europe can sign up to be selected to purchase one Legacy Booster Display.",
+      "observedAt": "2026-12-16T07:03:07.938Z"
+    },
+    {
+      "field": "draw",
+      "value": {
+        "opensAt": "2027-01-06T17:00:00.000Z",
+        "closesAt": "2027-01-08T17:00:00.000Z",
+        "url": null,
+        "region": "North America and Europe"
+      },
+      "source": "riot-news",
+      "tier": "official",
+      "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
+      "evidence": "Starting January 6th, 2027, players in North America and Europe can sign up to be selected to purchase one Legacy Booster Display.",
+      "observedAt": "2026-12-16T07:03:07.938Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-15T12:49:33.360Z"
+  "updatedAt": "2026-12-16T07:03:07.938Z"
 }
