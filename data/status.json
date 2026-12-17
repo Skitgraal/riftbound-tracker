@@ -1,11 +1,11 @@
 {
   "prices": {
-    "lastRunAt": "2026-12-17T11:43:00.736Z",
-    "lastSuccessAt": "2026-12-17T11:43:00.736Z",
+    "lastRunAt": "2026-12-17T18:28:20.662Z",
+    "lastSuccessAt": "2026-12-17T18:28:20.662Z",
     "consecutiveFailures": 0,
     "info": {
       "priceGuideCreatedAt": "2026-12-17T02:45:01+0100",
-      "catalogCreatedAt": "2026-12-16T12:26:25+0100",
+      "catalogCreatedAt": "2026-12-17T12:34:08+0100",
       "lastSnapshotDate": "2026-12-17"
     }
   },
