@@ -40,11 +40,11 @@
       "source": "stomping-grounds",
       "url": "https://www.stompinggroundstcg.com/products/riftbound-league-of-legends-tcg-origins-booster-display",
       "price": {
-        "amount": 129,
+        "amount": 179,
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-16T07:03:07.938Z"
+      "lastSeenAt": "2026-12-17T01:27:55.014Z"
     },
     {
       "source": "face-to-face",
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-16T18:59:53.103Z"
+  "updatedAt": "2026-12-17T01:27:55.014Z"
 }

@@ -27,11 +27,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-tcg-legacy-booster-display-24-boosters-en",
       "price": {
-        "amount": 136,
+        "amount": 137,
         "currency": "EUR"
       },
       "availability": "preorder",
-      "lastSeenAt": "2026-12-16T18:59:53.103Z"
+      "lastSeenAt": "2026-12-17T01:27:55.014Z"
     }
   ],
   "claims": [
@@ -159,5 +159,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-16T18:59:53.103Z"
+  "updatedAt": "2026-12-17T01:27:55.014Z"
 }

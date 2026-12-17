@@ -23,8 +23,8 @@
         "amount": 66,
         "currency": "EUR"
       },
-      "availability": "preorder",
-      "lastSeenAt": "2026-12-16T07:03:07.938Z"
+      "availability": "out_of_stock",
+      "lastSeenAt": "2026-12-17T01:27:55.014Z"
     }
   ],
   "claims": [
@@ -75,5 +75,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-16T07:03:07.938Z"
+  "updatedAt": "2026-12-17T01:27:55.014Z"
 }
