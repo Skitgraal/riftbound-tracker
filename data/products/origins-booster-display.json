@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-origins-booster-box-24-ingles",
       "price": {
-        "amount": 316,
+        "amount": 315,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-17T22:15:46.282Z"
+      "lastSeenAt": "2026-12-18T08:29:13.767Z"
     },
     {
       "source": "cardcosmos",
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-18T01:33:34.493Z"
+  "updatedAt": "2026-12-18T08:29:13.767Z"
 }
