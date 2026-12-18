@@ -20,21 +20,21 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-unleashed-booster-box",
       "price": {
-        "amount": 184,
+        "amount": 183,
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-17T08:36:34.444Z"
+      "lastSeenAt": "2026-12-18T16:22:31.202Z"
     },
     {
       "source": "cardcosmos",
       "url": "https://cardcosmos.de/products/riftbound-league-of-legends-unleashed-booster-display-en",
       "price": {
-        "amount": 129.9,
+        "amount": 179.9,
         "currency": "EUR"
       },
-      "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-17T22:15:46.282Z"
+      "availability": "in_stock",
+      "lastSeenAt": "2026-12-18T16:22:31.202Z"
     },
     {
       "source": "stomping-grounds",
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-18T01:33:34.493Z"
+  "updatedAt": "2026-12-18T16:22:31.202Z"
 }
