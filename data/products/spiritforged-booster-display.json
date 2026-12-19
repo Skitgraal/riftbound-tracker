@@ -43,8 +43,8 @@
         "amount": 155,
         "currency": "USD"
       },
-      "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-18T16:22:31.202Z"
+      "availability": "in_stock",
+      "lastSeenAt": "2026-12-19T08:07:41.480Z"
     },
     {
       "source": "face-to-face",
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-19T01:25:17.495Z"
+  "updatedAt": "2026-12-19T08:07:41.480Z"
 }
