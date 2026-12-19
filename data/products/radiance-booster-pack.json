@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-tcg-radiance-booster-pack-en",
       "price": {
-        "amount": 8,
+        "amount": 7,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-19T01:25:17.495Z"
+      "lastSeenAt": "2026-12-19T23:11:38.903Z"
     },
     {
       "source": "face-to-face",
@@ -184,5 +184,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-19T01:25:17.495Z"
+  "updatedAt": "2026-12-19T23:11:38.903Z"
 }
