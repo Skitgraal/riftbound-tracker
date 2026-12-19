@@ -34,7 +34,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-18T16:22:31.202Z"
+      "lastSeenAt": "2026-12-19T18:38:12.766Z"
     },
     {
       "source": "stomping-grounds",
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-19T08:07:41.480Z"
+  "updatedAt": "2026-12-19T18:38:12.766Z"
 }
