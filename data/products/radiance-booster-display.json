@@ -43,17 +43,17 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-17T22:15:46.282Z"
+      "lastSeenAt": "2026-12-19T01:25:17.495Z"
     },
     {
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-tcg-radiance-booster-display-24-boosters-en",
       "price": {
-        "amount": 184,
+        "amount": 183,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-18T20:39:58.733Z"
+      "lastSeenAt": "2026-12-19T01:25:17.495Z"
     },
     {
       "source": "cardcosmos",
@@ -63,7 +63,7 @@
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-17T22:15:46.282Z"
+      "lastSeenAt": "2026-12-19T01:25:17.495Z"
     },
     {
       "source": "stomping-grounds",
@@ -73,7 +73,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-17T22:15:46.282Z"
+      "lastSeenAt": "2026-12-19T01:25:17.495Z"
     },
     {
       "source": "face-to-face",
@@ -83,7 +83,7 @@
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-17T22:15:46.282Z"
+      "lastSeenAt": "2026-12-19T01:25:17.495Z"
     }
   ],
   "claims": [
@@ -501,5 +501,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-18T20:39:58.733Z"
+  "updatedAt": "2026-12-19T01:25:17.495Z"
 }
