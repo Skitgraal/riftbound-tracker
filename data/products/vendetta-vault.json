@@ -27,7 +27,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-19T18:38:12.766Z"
+      "lastSeenAt": "2026-12-20T23:41:53.032Z"
     },
     {
       "source": "cardcosmos",
@@ -345,5 +345,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-20T05:19:26.237Z"
+  "updatedAt": "2026-12-20T23:41:53.032Z"
 }
