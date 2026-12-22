@@ -31,7 +31,7 @@
         "currency": "EUR"
       },
       "availability": "preorder",
-      "lastSeenAt": "2026-12-21T15:48:35.880Z"
+      "lastSeenAt": "2026-12-22T15:57:50.491Z"
     }
   ],
   "claims": [
@@ -159,5 +159,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-21T15:48:35.880Z"
+  "updatedAt": "2026-12-22T15:57:50.491Z"
 }
