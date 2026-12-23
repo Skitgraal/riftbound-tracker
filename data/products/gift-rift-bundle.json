@@ -36,11 +36,11 @@
       "source": "stomping-grounds",
       "url": "https://www.stompinggroundstcg.com/products/riftbound-league-of-legends-tcg-gift-to-the-rift-bundle",
       "price": {
-        "amount": 105,
+        "amount": 99,
         "currency": "USD"
       },
-      "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-22T06:51:39.903Z"
+      "availability": "in_stock",
+      "lastSeenAt": "2026-12-23T02:36:11.989Z"
     },
     {
       "source": "cardcosmos",
@@ -239,8 +239,17 @@
       "url": "https://www.universetcg.com/products/riftbound-gift-of-the-rift-bundle-english",
       "evidence": "Riftbound: League of Legends TCG - Gift of the Rift Bundle · 133 EUR · indisponible",
       "observedAt": "2026-12-09T04:53:25.866Z"
+    },
+    {
+      "field": "status",
+      "value": "released",
+      "source": "stomping-grounds",
+      "tier": "relay",
+      "url": "https://www.stompinggroundstcg.com/products/riftbound-league-of-legends-tcg-gift-to-the-rift-bundle",
+      "evidence": "Riftbound: League of Legends TCG - Gift of the Rift Bundle · 99 USD · disponible",
+      "observedAt": "2026-12-23T02:36:11.989Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-22T21:34:09.171Z"
+  "updatedAt": "2026-12-23T02:36:11.989Z"
 }
