@@ -66,8 +66,8 @@
         "amount": 19.99,
         "currency": "CAD"
       },
-      "availability": "in_stock",
-      "lastSeenAt": "2026-12-23T11:39:56.951Z"
+      "availability": "out_of_stock",
+      "lastSeenAt": "2026-12-24T08:59:46.250Z"
     }
   ],
   "claims": [
@@ -319,5 +319,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-23T11:39:56.951Z"
+  "updatedAt": "2026-12-24T08:59:46.250Z"
 }
