@@ -37,17 +37,17 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-23T11:39:56.951Z"
+      "lastSeenAt": "2026-12-24T17:21:17.082Z"
     },
     {
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-x-worlds-2026-edition",
       "price": {
-        "amount": 655,
+        "amount": 656,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-24T08:59:46.250Z"
+      "lastSeenAt": "2026-12-24T17:21:17.082Z"
     }
   ],
   "claims": [
@@ -306,5 +306,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-24T08:59:46.250Z"
+  "updatedAt": "2026-12-24T17:21:17.082Z"
 }
