@@ -67,7 +67,7 @@
         "currency": "CAD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-24T08:59:46.250Z"
+      "lastSeenAt": "2026-12-25T15:50:10.872Z"
     }
   ],
   "claims": [
@@ -319,5 +319,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-24T17:21:17.082Z"
+  "updatedAt": "2026-12-25T15:50:10.872Z"
 }
