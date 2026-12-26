@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-spiritforged-booster-pack-english",
       "price": {
-        "amount": 14,
+        "amount": 19,
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-25T21:23:05.000Z"
+      "lastSeenAt": "2026-12-26T17:44:52.330Z"
     },
     {
       "source": "face-to-face",
@@ -130,5 +130,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-25T21:23:05.000Z"
+  "updatedAt": "2026-12-26T17:44:52.330Z"
 }

@@ -33,11 +33,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/rb-04sd01-en-vendetta-deck-showdown",
       "price": {
-        "amount": 39,
+        "amount": 55,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-25T21:23:05.000Z"
+      "lastSeenAt": "2026-12-26T17:44:52.330Z"
     },
     {
       "source": "cardcosmos",
@@ -67,7 +67,7 @@
         "currency": "CAD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-25T15:50:10.872Z"
+      "lastSeenAt": "2026-12-26T17:44:52.330Z"
     }
   ],
   "claims": [
@@ -319,5 +319,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-25T21:23:05.000Z"
+  "updatedAt": "2026-12-26T17:44:52.330Z"
 }

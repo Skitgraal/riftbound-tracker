@@ -26,11 +26,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-gift-of-the-rift-bundle-english",
       "price": {
-        "amount": 131,
+        "amount": 188,
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-26T11:06:43.589Z"
+      "lastSeenAt": "2026-12-26T17:44:52.330Z"
     },
     {
       "source": "stomping-grounds",
@@ -40,7 +40,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-25T15:50:10.872Z"
+      "lastSeenAt": "2026-12-26T17:44:52.330Z"
     },
     {
       "source": "cardcosmos",
@@ -251,5 +251,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-26T11:06:43.589Z"
+  "updatedAt": "2026-12-26T17:44:52.330Z"
 }
