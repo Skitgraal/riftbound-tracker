@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-vendetta-booster-display-24-boosters-english-league-of-legends-tcg-universe-tcg-copy",
       "price": {
-        "amount": 13,
+        "amount": 9,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-26T17:44:52.330Z"
+      "lastSeenAt": "2026-12-26T22:04:36.716Z"
     },
     {
       "source": "face-to-face",
@@ -34,7 +34,7 @@
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-25T21:23:05.000Z"
+      "lastSeenAt": "2026-12-26T22:04:36.716Z"
     }
   ],
   "claims": [
@@ -175,5 +175,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-26T17:44:52.330Z"
+  "updatedAt": "2026-12-26T22:04:36.716Z"
 }
