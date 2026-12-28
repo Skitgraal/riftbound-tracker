@@ -43,11 +43,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/rb-04bd01-en-vendetta-booster-display",
       "price": {
-        "amount": 210,
+        "amount": 209,
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-27T22:28:26.470Z"
+      "lastSeenAt": "2026-12-28T19:14:52.689Z"
     },
     {
       "source": "cardcosmos",
@@ -57,7 +57,7 @@
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-27T17:00:21.530Z"
+      "lastSeenAt": "2026-12-28T19:14:52.689Z"
     },
     {
       "source": "stomping-grounds",
@@ -463,5 +463,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-27T22:28:26.470Z"
+  "updatedAt": "2026-12-28T19:14:52.689Z"
 }
