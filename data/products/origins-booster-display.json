@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-origins-booster-box-24-ingles",
       "price": {
-        "amount": 314,
+        "amount": 313,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-29T12:49:17.374Z"
+      "lastSeenAt": "2026-12-29T21:21:13.605Z"
     },
     {
       "source": "cardcosmos",
@@ -44,17 +44,17 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-28T19:14:52.689Z"
+      "lastSeenAt": "2026-12-29T21:21:13.605Z"
     },
     {
       "source": "face-to-face",
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-origins-booster-box",
       "price": {
-        "amount": 249.99,
+        "amount": 219.99,
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-29T03:03:37.997Z"
+      "lastSeenAt": "2026-12-29T21:21:13.605Z"
     }
   ],
   "claims": [
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-29T12:49:17.374Z"
+  "updatedAt": "2026-12-29T21:21:13.605Z"
 }
