@@ -1,12 +1,12 @@
 {
   "prices": {
-    "lastRunAt": "2026-12-28T14:23:41.880Z",
-    "lastSuccessAt": "2026-12-28T14:23:41.880Z",
+    "lastRunAt": "2026-12-29T03:43:33.792Z",
+    "lastSuccessAt": "2026-12-29T03:43:33.792Z",
     "consecutiveFailures": 0,
     "info": {
-      "priceGuideCreatedAt": "2026-12-28T02:41:44+0100",
+      "priceGuideCreatedAt": "2026-12-29T02:45:05+0100",
       "catalogCreatedAt": "2026-12-28T10:34:45+0100",
-      "lastSnapshotDate": "2026-12-28"
+      "lastSnapshotDate": "2026-12-29"
     }
   },
   "source:cardcosmos": {
