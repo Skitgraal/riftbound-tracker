@@ -43,7 +43,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-27T22:28:26.470Z"
+      "lastSeenAt": "2026-12-29T03:03:37.997Z"
     },
     {
       "source": "universe-tcg",
@@ -63,7 +63,7 @@
         "currency": "EUR"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-27T22:28:26.470Z"
+      "lastSeenAt": "2026-12-29T03:03:37.997Z"
     },
     {
       "source": "stomping-grounds",
@@ -73,7 +73,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-27T22:28:26.470Z"
+      "lastSeenAt": "2026-12-29T03:03:37.997Z"
     },
     {
       "source": "face-to-face",
@@ -83,7 +83,7 @@
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-27T22:28:26.470Z"
+      "lastSeenAt": "2026-12-29T03:03:37.997Z"
     }
   ],
   "claims": [
@@ -501,5 +501,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2026-12-28T06:58:19.624Z"
+  "updatedAt": "2026-12-29T03:03:37.997Z"
 }
