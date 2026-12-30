@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-unleashed-booster-box",
       "price": {
-        "amount": 183,
+        "amount": 182,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-29T21:21:13.605Z"
+      "lastSeenAt": "2026-12-30T12:00:12.070Z"
     },
     {
       "source": "cardcosmos",
@@ -44,7 +44,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-29T03:03:37.997Z"
+      "lastSeenAt": "2026-12-30T12:00:12.070Z"
     },
     {
       "source": "face-to-face",
@@ -54,7 +54,7 @@
         "currency": "CAD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-29T03:03:37.997Z"
+      "lastSeenAt": "2026-12-30T12:00:12.070Z"
     }
   ],
   "claims": [
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-29T21:21:13.605Z"
+  "updatedAt": "2026-12-30T12:00:12.070Z"
 }
