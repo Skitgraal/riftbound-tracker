@@ -9,8 +9,8 @@
   "releaseDate": null,
   "status": "released",
   "reliability": "unconfirmed",
-  "image": "media/spiritforged-booster-display-f0d8ddae.jpg",
-  "imageSource": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/ot_57369193218389.jpg?v=1794265893&width=1200",
+  "image": "media/spiritforged-booster-display-ee4f9214.jpg",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Spiritforged_Booster_Display_-_EN_ee7cf284115e4b34.webp?v=1798641629&width=1200",
   "officialUrl": null,
   "cmProductId": null,
   "possibleDuplicateOf": null,
@@ -237,8 +237,17 @@
       "url": "https://cardcosmos.de/products/riftbound-league-of-legends-spiritforged-booster-display-englisch",
       "evidence": "Riftbound: League of Legends - Spiritforged Booster Display - EN · 149.99 EUR · indisponible",
       "observedAt": "2026-11-24T19:59:23.782Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Spiritforged_Booster_Display_-_EN_ee7cf284115e4b34.webp?v=1798641629&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-spiritforged-booster-display-englisch",
+      "evidence": "Riftbound: League of Legends - Spiritforged Booster Display - EN · 169.9 EUR · indisponible",
+      "observedAt": "2026-12-30T21:15:05.476Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-30T12:00:12.070Z"
+  "updatedAt": "2026-12-30T21:15:05.476Z"
 }
