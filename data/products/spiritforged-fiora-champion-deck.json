@@ -20,11 +20,11 @@
       "source": "universe-tcg",
       "url": "https://www.universetcg.com/products/riftbound-spiritforged-champion-deck-fiora",
       "price": {
-        "amount": 28,
+        "amount": 27,
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-30T12:00:12.070Z"
+      "lastSeenAt": "2026-12-31T09:36:42.414Z"
     },
     {
       "source": "cardcosmos",
@@ -240,5 +240,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-30T12:00:12.070Z"
+  "updatedAt": "2026-12-31T09:36:42.414Z"
 }
