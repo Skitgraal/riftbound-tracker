@@ -39,8 +39,8 @@
         "amount": 99,
         "currency": "USD"
       },
-      "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-31T17:58:25.235Z"
+      "availability": "in_stock",
+      "lastSeenAt": "2026-12-31T23:44:33.948Z"
     },
     {
       "source": "cardcosmos",
@@ -251,5 +251,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-31T17:58:25.235Z"
+  "updatedAt": "2026-12-31T23:44:33.948Z"
 }
