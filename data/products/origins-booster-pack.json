@@ -34,7 +34,7 @@
         "currency": "CAD"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-31T01:08:50.309Z"
+      "lastSeenAt": "2027-01-01T07:16:56.722Z"
     },
     {
       "source": "cardcosmos",
@@ -185,5 +185,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2026-12-31T17:58:25.235Z"
+  "updatedAt": "2027-01-01T07:16:56.722Z"
 }
