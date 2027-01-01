@@ -37,7 +37,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-31T17:58:25.235Z"
+      "lastSeenAt": "2027-01-01T23:52:09.235Z"
     },
     {
       "source": "universe-tcg",
@@ -47,7 +47,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2026-12-31T17:58:25.235Z"
+      "lastSeenAt": "2027-01-01T23:52:09.235Z"
     },
     {
       "source": "cardcosmos",
@@ -67,7 +67,7 @@
         "currency": "USD"
       },
       "availability": "out_of_stock",
-      "lastSeenAt": "2026-12-31T17:58:25.235Z"
+      "lastSeenAt": "2027-01-01T23:52:09.235Z"
     },
     {
       "source": "face-to-face",
@@ -76,8 +76,8 @@
         "amount": 129.99,
         "currency": "CAD"
       },
-      "availability": "in_stock",
-      "lastSeenAt": "2026-12-31T17:58:25.235Z"
+      "availability": "out_of_stock",
+      "lastSeenAt": "2027-01-01T23:52:09.235Z"
     }
   ],
   "claims": [
@@ -463,5 +463,5 @@
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2027-01-01T07:16:56.722Z"
+  "updatedAt": "2027-01-01T23:52:09.235Z"
 }
