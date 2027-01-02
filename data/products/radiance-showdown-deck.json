@@ -27,7 +27,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2027-01-01T07:16:56.722Z"
+      "lastSeenAt": "2027-01-02T15:30:51.392Z"
     }
   ],
   "claims": [
@@ -144,5 +144,5 @@
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2027-01-01T07:16:56.722Z"
+  "updatedAt": "2027-01-02T15:30:51.392Z"
 }
