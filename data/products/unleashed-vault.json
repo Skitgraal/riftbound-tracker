@@ -9,8 +9,8 @@
   "releaseDate": null,
   "status": "released",
   "reliability": "unconfirmed",
-  "image": "media/unleashed-vault-f1999e75.jpg",
-  "imageSource": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/ot_55130841055573.jpg?v=1794266843&width=1200",
+  "image": "media/unleashed-vault-cd72cf0b.jpg",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Unleashed_Vault_-_EN_665741f6534ec18d.webp?v=1798912187&width=1200",
   "officialUrl": null,
   "cmProductId": null,
   "possibleDuplicateOf": null,
@@ -209,8 +209,17 @@
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-unleashed-vault",
       "evidence": "Riftbound: League of Legends TCG: Unleashed - Vault · 69.99 CAD · indisponible",
       "observedAt": "2026-11-24T19:59:23.782Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Unleashed_Vault_-_EN_665741f6534ec18d.webp?v=1798912187&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-unleashed-vault-englisch",
+      "evidence": "Riftbound: League of Legends - Unleashed Vault - EN · 29.99 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2027-01-01T23:52:09.235Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }

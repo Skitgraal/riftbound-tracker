@@ -9,8 +9,8 @@
   "releaseDate": null,
   "status": "released",
   "reliability": "unconfirmed",
-  "image": "media/unleashed-booster-display-7df76705.jpg",
-  "imageSource": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/ot_55130843382101.jpg?v=1794266863&width=1200",
+  "image": "media/unleashed-booster-display-aca22b78.jpg",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Unleashed_Booster_Display_-_EN.png?v=1798912188&width=1200",
   "officialUrl": null,
   "cmProductId": null,
   "possibleDuplicateOf": null,
@@ -237,8 +237,17 @@
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-unleashed-booster-box",
       "evidence": "Riftbound: League of Legends TCG: Unleashed - Booster Box · 229.99 CAD · indisponible",
       "observedAt": "2026-11-24T19:59:23.782Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Unleashed_Booster_Display_-_EN.png?v=1798912188&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-unleashed-booster-display-en",
+      "evidence": "Riftbound: League of Legends - Unleashed Booster Display - EN · 179.9 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2027-01-02T15:30:51.392Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }

@@ -12,8 +12,8 @@
   },
   "status": "released",
   "reliability": "confirmed",
-  "image": "media/radiance-vault-3a462bf4.jpg",
-  "imageSource": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/ot_56985788645717.jpg?v=1794265615&width=1200",
+  "image": "media/radiance-vault-b7c25d3d.jpg",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Radiance_Vault_-_EN_8f3e95e32d9ac781.webp?v=1798912187&width=1200",
   "officialUrl": "https://playriftbound.com/en-us/news/announcements/the-radiance-overview",
   "cmProductId": null,
   "possibleDuplicateOf": null,
@@ -333,8 +333,17 @@
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-radiance-vault",
       "evidence": "Riftbound: League of Legends TCG: Radiance - Vault · 49.99 CAD · disponible",
       "observedAt": "2026-11-24T19:59:23.782Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Radiance_Vault_-_EN_8f3e95e32d9ac781.webp?v=1798912187&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-radiance-vault-englisch",
+      "evidence": "Riftbound: League of Legends - Radiance Vault - EN · 29.9 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2027-01-01T23:52:09.235Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }

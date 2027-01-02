@@ -9,8 +9,8 @@
   "releaseDate": null,
   "status": "released",
   "reliability": "unconfirmed",
-  "image": "media/origins-champion-deck-jinx-850b6750.jpg",
-  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Origins_Champion_Deck_Jinx_-_EN_eb05f8184ff8b66a.webp?v=1791207389&width=1200",
+  "image": "media/origins-champion-deck-jinx-ed2baa67.jpg",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Origins_Champion_Deck_Jinx_-_EN_eb05f8184ff8b66a.webp?v=1798912187&width=1200",
   "officialUrl": null,
   "cmProductId": null,
   "possibleDuplicateOf": null,
@@ -182,8 +182,17 @@
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-origins-champion-deck-jinx",
       "evidence": "Riftbound: League of Legends TCG: Origins - Champion Deck - Jinx · 39.99 CAD · indisponible",
       "observedAt": "2026-11-24T19:59:23.782Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Origins_Champion_Deck_Jinx_-_EN_eb05f8184ff8b66a.webp?v=1798912187&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-origins-champion-deck-jinx-englisch",
+      "evidence": "Riftbound: League of Legends - Origins Champion Deck Jinx - EN · 19.99 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2027-01-01T23:52:09.235Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }

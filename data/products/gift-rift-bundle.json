@@ -15,8 +15,8 @@
   },
   "status": "released",
   "reliability": "confirmed",
-  "image": "media/gift-rift-bundle-c572b1da.jpg",
-  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/LOLRiftboundGiftofRiftBundleEN.webp?v=1796303972&width=1200",
+  "image": "media/gift-rift-bundle-25bbf1f5.jpg",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/LOLRiftboundGiftofRiftBundleEN.webp?v=1798912187&width=1200",
   "officialUrl": "https://playriftbound.com/en-us/news/announcements/riftbounds-2026-drawings",
   "cmProductId": null,
   "possibleDuplicateOf": null,
@@ -248,8 +248,17 @@
       "url": "https://www.stompinggroundstcg.com/products/riftbound-league-of-legends-tcg-gift-to-the-rift-bundle",
       "evidence": "Riftbound: League of Legends TCG - Gift of the Rift Bundle · 99 USD · disponible",
       "observedAt": "2026-12-23T02:36:11.989Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/LOLRiftboundGiftofRiftBundleEN.webp?v=1798912187&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-gift-of-the-rift-bundle-englisch",
+      "evidence": "Riftbound: League of Legends - Gift of the Rift Bundle - EN · 139.9 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2027-01-01T23:52:09.235Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }

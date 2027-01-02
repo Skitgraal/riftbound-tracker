@@ -73,11 +73,11 @@
       "source": "face-to-face",
       "url": "https://facetofacegames.com/products/riftbound-league-of-legends-tcg-vendetta-booster-box",
       "price": {
-        "amount": 129.99,
+        "amount": 159.99,
         "currency": "CAD"
       },
-      "availability": "out_of_stock",
-      "lastSeenAt": "2027-01-01T23:52:09.235Z"
+      "availability": "in_stock",
+      "lastSeenAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "claims": [
@@ -460,8 +460,17 @@
       "url": "https://playriftbound.com/en-us/news/announcements/september-merch-store-update",
       "evidence": "Email Sign-Up Window: September 8-10 at 9:00 AM Pacific Time",
       "observedAt": "2026-11-27T22:46:26.420Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Vendetta_Booster_Display_-_EN_c2d301304948dae4.webp?v=1798912187&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-vendetta-booster-display-englisch",
+      "evidence": "Riftbound: League of Legends - Vendetta Booster Display - EN · 159.9 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2027-01-02T15:30:51.392Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }

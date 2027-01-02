@@ -10,16 +10,16 @@
     }
   },
   "source:cardcosmos": {
-    "lastRunAt": "2027-01-02T15:30:51.392Z",
-    "lastSuccessAt": "2027-01-02T15:30:51.392Z",
+    "lastRunAt": "2027-01-02T20:54:04.671Z",
+    "lastSuccessAt": "2027-01-02T20:54:04.671Z",
     "consecutiveFailures": 0,
     "info": {
       "items": 20
     }
   },
   "source:discord-relay": {
-    "lastRunAt": "2027-01-02T15:30:51.392Z",
-    "lastSuccessAt": "2027-01-02T15:30:51.392Z",
+    "lastRunAt": "2027-01-02T20:54:04.671Z",
+    "lastSuccessAt": "2027-01-02T20:54:04.671Z",
     "consecutiveFailures": 0,
     "info": {
       "items": 3,
@@ -27,24 +27,24 @@
     }
   },
   "source:face-to-face": {
-    "lastRunAt": "2027-01-02T15:30:51.392Z",
-    "lastSuccessAt": "2027-01-02T15:30:51.392Z",
+    "lastRunAt": "2027-01-02T20:54:04.671Z",
+    "lastSuccessAt": "2027-01-02T20:54:04.671Z",
     "consecutiveFailures": 0,
     "info": {
       "items": 27
     }
   },
   "source:riot-merch": {
-    "lastRunAt": "2027-01-02T15:30:51.392Z",
-    "lastSuccessAt": "2027-01-02T15:30:51.392Z",
+    "lastRunAt": "2027-01-02T20:54:04.671Z",
+    "lastSuccessAt": "2027-01-02T20:54:04.671Z",
     "consecutiveFailures": 0,
     "info": {
       "items": 9
     }
   },
   "source:riot-news": {
-    "lastRunAt": "2027-01-02T15:30:51.392Z",
-    "lastSuccessAt": "2027-01-02T15:30:51.392Z",
+    "lastRunAt": "2027-01-02T20:54:04.671Z",
+    "lastSuccessAt": "2027-01-02T20:54:04.671Z",
     "consecutiveFailures": 0,
     "info": {
       "items": 110,
@@ -52,24 +52,24 @@
     }
   },
   "source:stomping-grounds": {
-    "lastRunAt": "2027-01-02T15:30:51.392Z",
-    "lastSuccessAt": "2027-01-02T15:30:51.392Z",
+    "lastRunAt": "2027-01-02T20:54:04.671Z",
+    "lastSuccessAt": "2027-01-02T20:54:04.671Z",
     "consecutiveFailures": 0,
     "info": {
       "items": 19
     }
   },
   "source:universe-tcg": {
-    "lastRunAt": "2027-01-02T15:30:51.392Z",
-    "lastSuccessAt": "2027-01-02T15:30:51.392Z",
+    "lastRunAt": "2027-01-02T20:54:04.671Z",
+    "lastSuccessAt": "2027-01-02T20:54:04.671Z",
     "consecutiveFailures": 0,
     "info": {
       "items": 33
     }
   },
   "watch": {
-    "lastRunAt": "2027-01-02T15:30:51.392Z",
-    "lastSuccessAt": "2027-01-02T15:30:51.392Z",
+    "lastRunAt": "2027-01-02T20:54:04.671Z",
+    "lastSuccessAt": "2027-01-02T20:54:04.671Z",
     "consecutiveFailures": 0,
     "info": {
       "products": 48,

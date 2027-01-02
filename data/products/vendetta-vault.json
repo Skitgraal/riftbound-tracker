@@ -12,8 +12,8 @@
   },
   "status": "released",
   "reliability": "confirmed",
-  "image": "media/vendetta-vault-a006c203.jpg",
-  "imageSource": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/ot_55328140329301.jpg?v=1794267019&width=1200",
+  "image": "media/vendetta-vault-0fda19eb.jpg",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Vendetta_Vault_-_EN_58691c4c18635f17.webp?v=1798912187&width=1200",
   "officialUrl": "https://playriftbound.com/en-us/news/announcements/the-vendetta-overview",
   "cmProductId": null,
   "possibleDuplicateOf": null,
@@ -342,8 +342,17 @@
       "url": "https://playriftbound.com/en-us/news/announcements/the-vendetta-overview",
       "evidence": "The Vault returns, bringing players a storage box, six Vendetta boosters, and Runes.",
       "observedAt": "2026-11-25T19:01:12.003Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Vendetta_Vault_-_EN_58691c4c18635f17.webp?v=1798912187&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-vendetta-vault-englisch",
+      "evidence": "Riftbound: League of Legends - Vendetta Vault - EN · 29.99 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2027-01-01T23:52:09.235Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }

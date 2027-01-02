@@ -9,8 +9,8 @@
   "releaseDate": null,
   "status": "released",
   "reliability": "unconfirmed",
-  "image": "media/origins-booster-display-f2352e9b.jpg",
-  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Origins_Booster_Display_-_EN_3ec684a13043a162.webp?v=1798641629&width=1200",
+  "image": "media/origins-booster-display-97a8a1b3.jpg",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Origins_Booster_Display_-_EN_3ec684a13043a162.webp?v=1798912187&width=1200",
   "officialUrl": null,
   "cmProductId": null,
   "possibleDuplicateOf": null,
@@ -246,8 +246,17 @@
       "url": "https://cardcosmos.de/products/riftbound-league-of-legends-origins-booster-display-englisch",
       "evidence": "Riftbound: League of Legends - Origins Booster Display - EN · 199.99 EUR · indisponible",
       "observedAt": "2026-12-30T21:15:05.476Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Origins_Booster_Display_-_EN_3ec684a13043a162.webp?v=1798912187&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-origins-booster-display-englisch",
+      "evidence": "Riftbound: League of Legends - Origins Booster Display - EN · 199.99 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2027-01-02T15:30:51.392Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }

@@ -9,8 +9,8 @@
   "releaseDate": null,
   "status": "released",
   "reliability": "unconfirmed",
-  "image": "media/spiritforged-rumble-champion-deck-0e63eca9.jpg",
-  "imageSource": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/ot_55056569139541.jpg?v=1794266210&width=1200",
+  "image": "media/spiritforged-rumble-champion-deck-2038e0a5.jpg",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Spiritforged_Champion-Deck_Rumble_-_EN_b36d628810c8b968.webp?v=1798912187&width=1200",
   "officialUrl": null,
   "cmProductId": null,
   "possibleDuplicateOf": null,
@@ -24,7 +24,7 @@
         "currency": "EUR"
       },
       "availability": "in_stock",
-      "lastSeenAt": "2027-01-01T16:48:58.586Z"
+      "lastSeenAt": "2027-01-02T20:54:04.671Z"
     },
     {
       "source": "cardcosmos",
@@ -237,8 +237,17 @@
       "url": "https://cardcosmos.de/products/riftbound-league-of-legends-spiritforged-champion-deck-rumble-en",
       "evidence": "Riftbound: League of Legends - Spiritforged Champion-Deck Rumble - EN · 29.9 EUR · indisponible",
       "observedAt": "2026-11-24T19:59:23.782Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Spiritforged_Champion-Deck_Rumble_-_EN_b36d628810c8b968.webp?v=1798912187&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-spiritforged-champion-deck-rumble-en",
+      "evidence": "Riftbound: League of Legends - Spiritforged Champion-Deck Rumble - EN · 29.9 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-24T19:37:51.814Z",
-  "updatedAt": "2027-01-01T23:52:09.235Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }

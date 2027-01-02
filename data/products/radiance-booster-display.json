@@ -498,8 +498,17 @@
       "url": "https://www.stompinggroundstcg.com/products/riftbound-league-of-legends-tcg-radiance-booster-box",
       "evidence": "Riftbound: League of Legends TCG - Radiance Booster Box · 99 USD · disponible",
       "observedAt": "2026-11-26T11:05:53.746Z"
+    },
+    {
+      "field": "image",
+      "value": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Riftbound_League_of_Legends_-_Radiance_Booster_Display_-_EN_26221289704147ac.webp?v=1798912187&width=1200",
+      "source": "cardcosmos",
+      "tier": "relay",
+      "url": "https://cardcosmos.de/products/riftbound-league-of-legends-radiance-booster-display-englisch",
+      "evidence": "Riftbound: League of Legends - Radiance Booster Display - EN · 99.9 EUR · indisponible",
+      "observedAt": "2027-01-02T20:54:04.671Z"
     }
   ],
   "createdAt": "2026-11-23T22:04:12.120Z",
-  "updatedAt": "2027-01-01T23:52:09.235Z"
+  "updatedAt": "2027-01-02T20:54:04.671Z"
 }
